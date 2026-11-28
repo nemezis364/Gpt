@@ -14,8 +14,8 @@ jobs:
       - name: Pobierz projekt
         uses: actions/checkout@v4
       - name: Rozpakuj projekt
-        run: unzip -q RouletteVision_Stage3_5_AutoAPK.zip
-      - name: Zainstaluj Java 17
+        run: unzip -q RouletteVision_Stage3_6_AutoAPK.zip
+      - name: Zainstaluj unzipJava 17
         uses: actions/setup-java@v4
         with:
           distribution: temurin
